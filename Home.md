@@ -1,4 +1,4 @@
 Welcome to the quizproject wiki!
 
 
-[[https://github.com/valdircarvalho/quizproject/Fig01.png|Figura 01]]
+[[https://github.com/valdircarvalho/quizproject/Fig01.png|alt=octocat]]
