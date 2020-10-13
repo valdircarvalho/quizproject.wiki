@@ -7,4 +7,4 @@ Abaixo, deixo o diagrama de navegação básico e o diagrama de widgets (introdu
 
 [[https://github.com/valdircarvalho/quizproject/blob/master/GraficoNaveg.png|alt=octocat]]  
 
-[[https://github.com/valdircarvalho/quizproject/blob/master/Fig01.png|alt=octocat]]
+[[https://github.com/valdircarvalho/quizproject/blob/master/Fig02.png|alt=octocat]]
