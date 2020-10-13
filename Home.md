@@ -5,5 +5,6 @@ Basicamente, o aplicativo consiste em perguntas e respostas a respeito do tema C
  
 Abaixo, deixo o diagrama de navegação básico e o diagrama de widgets (introdutório).  
 
-[[https://github.com/valdircarvalho/quizproject/blob/master/GraficoNaveg.png|alt=octocat]]
+[[https://github.com/valdircarvalho/quizproject/blob/master/GraficoNaveg.png|alt=octocat]]  
+
 [[https://github.com/valdircarvalho/quizproject/blob/master/Fig01.png|alt=octocat]]
